@@ -4,4 +4,6 @@ O Sistema é simples, basta baixar, descompactar e abrir o arquivo index.html.
 
 ## TODO 
 
-* teste
+- Planejar sessoes
+- Escrever sessoes
+- Planejar paginas auxiliares
