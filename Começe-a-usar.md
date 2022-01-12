@@ -1,7 +1,16 @@
 # Começe a usar
 
-O Sistema é simples, basta baixar, descompactar e abrir o arquivo index.html.
+O Sistema é simples e ao mesmo tempo útil para uma jornada de trabalho bem planejada e organizada.
 
+## Funções disponíveis 
+
+O dashboard poderá ser utilizado em vários cenários, mas suas funções principais são:
+* Lançamento de horas trabalhadas
+* Gerenciamento de banco de horas
+
+O lançamento é feito indicando o tempo trabalhado em minutos, uma referência para sistemas externos como JIRA (issue_10), sendo que poderá ser re-utilizado esta referência em outros lançamentos e por fim, deverá inserir uma descrição da tarefa realizada. Uma vez lançado, o dashboard irá calcular de acordo com horário de início configurado (padrão 8h am), quanto tempo já foi lançado e qual a hora de trabalho que foi o ultimo lançamento. Esta hora não é a hora de registro do lançamento, mas o resultado do cálculo da hora inicial mais o total de minutos já lançado resultando no horário final lançado. Esta informação irá te ajudar a saber quanto tempo ficou sem lançar desde a última tarefa lançada de acordo com a hora atual.
+
+## 
 Sessoes
 - Começe a usar
 -- qual problema resolve
