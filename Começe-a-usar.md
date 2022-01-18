@@ -39,3 +39,5 @@ As versões lançadas serão disponibilidas neste [link](https://github.com/alex
 
 - Criar pagina Home para linkar com esta
 - Criar pagina para funcoes disponiveis detalhadas
+- Linkar readme com wiki
+- Criar card - replan comece a usar com um exemplo simples de uso completo
