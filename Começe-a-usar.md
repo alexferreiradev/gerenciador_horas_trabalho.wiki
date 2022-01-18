@@ -13,6 +13,8 @@ O lançamento é feito indicando o tempo trabalhado em minutos, uma referência 
 
 Uma vez lançado, o dashboard irá calcular de acordo com horário de início configurado (padrão 8h am), quanto tempo já foi lançado e qual a hora de trabalho que foi o ultimo lançamento. Esta hora não é a hora de registro do lançamento, mas o resultado do cálculo da hora inicial mais o total de minutos já lançado resultando no horário final lançado. Esta informação irá te ajudar a saber quanto tempo ficou sem lançar desde a última tarefa lançada de acordo com a hora atual.
 
+O banco de horas é outra função que pode ser utilizada. Poderá cadastrar a quantidade total de minutos que tem como banco de horas, tanto positivo quanto negativo. Contudo, é um banco manual, não tem nada automatizado ainda.
+
 O sistema conta com exportação de dados via JSON. São exportados todos dados necessários para reconstruir todo o estado do sistema quando foi exportado, como por exemplo: hora de inicio do dia, todos lançamentos e o banco de horas.
 
 ## Requisitos
@@ -27,39 +29,13 @@ O sistema pode ser instalado através do download do zip em [releases]() e desco
 
 Pronto, o sistema está rodando e pode ser utilizado
 
-## Sessoes
-- Começe a usar
--- qual problema resolve
--- porq utilizar 
--- Quem pode utilizar
--- INstalacao
--- Execução
--- Requisitos
-- Como usar 
-- Funções disponiveis
--- Organização de tempo por contabilização simples
--- Lançamento de tempos trabalhados
--- Dashboard de métricas uteis para planejamentos e novos lançamentos
--- Banco de horas manual
--- Exportação de dados em JSON
--- Layout dark
-- Releases notes
-- Como contribuir
--- Envie um PR ou um e-mail
-- Exportação de dados
--- Como fazer
--- Descricao de botao
--- qual formato salvo e nome de arquivo
--- quando exportar 
-- Importaçao de dados
--- limitação da versao atual
--- Campos a serem importados
--- Descricao de como importar no navegador
-- Atualização de versao
--- Como migrar para novas versoes
+## Limitações
+O sistema ainda não importa os dados através de uma UI. A importação de dados é manual, através da copia do json para um campo no localsotrage do navegador. 
+
+## Versões
+As versões lançadas serão disponibilidas neste [link](https://github.com/alexferreiradev/gerenciador_horas_trabalho/releases).
 
 ## TODO 
 
-- ~~Planejar sessoes~~
-- Escrever sessoes
-- Planejar paginas auxiliares
+- Criar pagina Home para linkar com esta
+- Criar pagina para funcoes disponiveis detalhadas
