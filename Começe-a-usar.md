@@ -34,10 +34,3 @@ O sistema ainda não importa os dados através de uma UI. A importação de dado
 
 ## Versões
 As versões lançadas serão disponibilidas neste [link](https://github.com/alexferreiradev/gerenciador_horas_trabalho/releases).
-
-## TODO 
-
-- Criar pagina Home para linkar com esta
-- Criar pagina para funcoes disponiveis detalhadas
-- Linkar readme com wiki
-- Criar card - replan comece a usar com um exemplo simples de uso completo
