@@ -1,4 +1,4 @@
-# Wiki do Gerenciador Horas de Talento
+## Wiki do Gerenciador Horas de Talento
 
 Este sistema é para ajudar talentos a terem produtividade.
 
